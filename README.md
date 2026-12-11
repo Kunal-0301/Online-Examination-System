@@ -1,5 +1,11 @@
 # Online-Examination-System
 
+# Project Details
+Project Number: 68
+Language: Python 3
+Developer: Kunal Das
+ERP: RU-26-02386
+
 # Project Overview
 The **Online Examination System** is a console-based application built in Python 3 that administers a multiple-choice examination to students. The system displays questions one by one, validates user inputs, allows question skipping, and automatically evaluates the final score, percentage, and Pass/Fail status at the end of the exam.
 
